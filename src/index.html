@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IConNECT 2026 - International Conference</title>
+    
+    <!-- Link ke file CSS hasil compile Tailwind lokal -->
+    <link rel="stylesheet" href="./output.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-heading font-bold flex items-center gap-2">
+                        <span class="text-primary-700">ICon</span><span class="text-secondary-600">NECT</span> <span class="text-gray-800 text-lg">2026</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#about" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">About</a>
+                    <a href="#call-for-papers" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Call For Papers</a>
+                    <a href="#speakers" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Speakers</a>
+                    <a href="#dates" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Dates</a>
+                    <a href="#registration" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Registration</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-secondary-600 text-white rounded-full hover:bg-secondary-700 font-semibold transition-all shadow-md hover:shadow-lg">Submit Paper</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-4 space-y-1">
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-md">About</a>
+                <a href="#call-for-papers" class="block px-3 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-md">Call For Papers</a>
+                <a href="#speakers" class="block px-3 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-md">Speakers</a>
+                <a href="#dates" class="block px-3 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-md">Dates</a>
+                <a href="#registration" class="block px-3 py-2 text-gray-700 hover:bg-primary-50 hover:text-primary-600 rounded-md">Registration</a>
+                <a href="#contact" class="block px-3 py-2 mt-4 text-center bg-secondary-600 text-white rounded-md font-medium">Submit Paper</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-bg text-white">
+        <!-- Abstract Tech Background Elements -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-20 pointer-events-none">
+            <svg class="absolute w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+            <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-secondary-500 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <div class="inline-block px-4 py-1.5 rounded-full glass-card text-sm font-semibold text-blue-200 mb-6 border border-blue-400/30">
+                        <i class="fas fa-calendar-alt mr-2 text-secondary-500"></i> October 15-17, 2026 | Bandar Lampung, Indonesia
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold leading-tight mb-6">
+                        International Conference on <br />
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-primary-500">Networking, Electrical,</span><br/>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary-400 to-secondary-600">Computer Science & Tech</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Shaping the future through innovative research and global collaboration. Join leading experts, researchers, and innovators at IConNECT 2026.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#registration" class="px-8 py-4 bg-primary-600 text-white rounded-lg hover:bg-primary-700 font-bold transition-all shadow-lg hover:shadow-primary-600/30 flex items-center justify-center">
+                            Register Now <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#call-for-papers" class="px-8 py-4 glass-card text-white rounded-lg hover:bg-white/10 font-bold transition-all flex items-center justify-center">
+                            <i class="fas fa-file-alt mr-2"></i> Call For Papers
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image/Graphic -->
+                <div class="hidden lg:block relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-primary-600/20 to-secondary-600/20 rounded-2xl transform rotate-3 scale-105"></div>
+                    <img src="/src/img/hero-iconnect.jpg" alt="Conference Audience" class="rounded-2xl shadow-2xl relative z-10 border border-gray-700">
+                    
+                    <!-- Floating Stat Cards -->
+                    <div class="absolute -bottom-6 -left-6 glass-card p-4 rounded-xl z-20 shadow-xl border border-white/10 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-primary-500 rounded-full flex items-center justify-center text-xl">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">500+</div>
+                            <div class="text-sm text-gray-300">Attendees</div>
+                        </div>
+                    </div>
+                    
+                    <div class="absolute -top-6 -right-6 glass-card p-4 rounded-xl z-20 shadow-xl border border-white/10 flex items-center gap-4">
+                        <div class="w-12 h-12 bg-secondary-500 rounded-full flex items-center justify-center text-xl">
+                            <i class="fas fa-globe-asia"></i>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold">30+</div>
+                            <div class="text-sm text-gray-300">Countries</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Call For Papers -->
+    <section id="call-for-papers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-secondary-600 font-semibold tracking-wider uppercase text-sm">Submit Your Work</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mt-2 mb-4">Call For Papers</h2>
+                <p class="text-gray-600">We invite researchers and practitioners to submit their original, unpublished papers in the following tracks.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Track 1 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-primary-100 text-primary-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Networking</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> 5G/6G Networks</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> IoT Architecture</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Network Security</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Cloud Computing</li>
+                    </ul>
+                </div>
+
+                <!-- Track 2 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 hover:border-secondary-200 hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-secondary-100 text-secondary-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-secondary-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Electrical Eng.</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Smart Grids</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Renewable Energy</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Power Electronics</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Control Systems</li>
+                    </ul>
+                </div>
+
+                <!-- Track 3 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-primary-100 text-primary-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Computer Science</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Artificial Intelligence</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Machine Learning</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Data Science</li>
+                        <li><i class="fas fa-check text-secondary-500 mr-2"></i> Software Engineering</li>
+                    </ul>
+                </div>
+
+                <!-- Track 4 -->
+                <div class="bg-gray-50 rounded-xl p-8 border border-gray-100 hover:border-secondary-200 hover:shadow-xl transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-secondary-100 text-secondary-600 rounded-lg flex items-center justify-center text-2xl mb-6 group-hover:bg-secondary-600 group-hover:text-white transition-colors">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Technology</h3>
+                    <ul class="space-y-2 text-gray-600 text-sm">
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Robotics</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Nanotechnology</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Quantum Computing</li>
+                        <li><i class="fas fa-check text-primary-500 mr-2"></i> Blockchain</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- <div class="mt-12 text-center">
+                <a href="#" class="inline-flex items-center text-primary-600 font-bold hover:text-primary-800 transition-colors">
+                    Download Full Call For Papers PDF <i class="fas fa-download ml-2"></i>
+                </a>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- 3. Speakers -->
+    <section id="speakers" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-primary-600 font-semibold tracking-wider uppercase text-sm">Experts & Visionaries</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mt-2 mb-4">Keynote Speakers</h2>
+                <p class="text-gray-600">Learn from world-renowned experts who are shaping the future of technology.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Speaker 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Speaker 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-primary-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-blue-400"><i class="fab fa-twitter text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900">Prof. Dr. Alex Chen</h3>
+                        <p class="text-secondary-600 font-medium text-sm mb-2">MIT Computer Science</p>
+                        <p class="text-gray-500 text-sm">Pioneer in AI and Next-Gen Networking Architectures.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Speaker 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-primary-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-blue-400"><i class="fab fa-twitter text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900">Dr. Sarah Johnson</h3>
+                        <p class="text-secondary-600 font-medium text-sm mb-2">Director of Research, TechCorp</p>
+                        <p class="text-gray-500 text-sm">Leading researcher in Renewable Energy Grids.</p>
+                    </div>
+                </div>
+
+                <!-- Speaker 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
+                    <div class="relative h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Speaker 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
+                            <div class="flex space-x-4 text-white">
+                                <a href="#" class="hover:text-primary-400"><i class="fab fa-linkedin text-xl"></i></a>
+                                <a href="#" class="hover:text-blue-400"><i class="fab fa-twitter text-xl"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold text-gray-900">Prof. Budi Santoso</h3>
+                        <p class="text-secondary-600 font-medium text-sm mb-2">University of Indonesia</p>
+                        <p class="text-gray-500 text-sm">Expert in IoT Security and Edge Computing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Important Dates -->
+    <section id="dates" class="py-20 bg-primary-900 text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%">
+                <pattern id="pattern-circles" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <circle cx="20" cy="20" r="2" fill="#fff"></circle>
+                </pattern>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#pattern-circles)"></rect>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-12 items-center">
+                <div class="lg:w-1/3">
+                    <span class="text-secondary-400 font-semibold tracking-wider uppercase text-sm">Mark Your Calendar</span>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mt-2 mb-6">Important Dates</h2>
+                    <p class="text-gray-300 mb-8">Ensure you don't miss any critical deadlines for paper submission, registration, and the conference itself.</p>
+                    <a href="#" class="px-6 py-3 bg-white text-primary-900 rounded-lg font-bold hover:bg-gray-100 transition-colors shadow-lg">
+                        Add to Calendar
+                    </a>
+                </div>
+
+                <div class="lg:w-2/3 w-full">
+                    <div class="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-white/20 before:to-transparent">
+                        
+                        <!-- Date 1 -->
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fas fa-file-upload"></i>
+                            </div>
+                            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-4 rounded-xl border border-white/20 hover:border-secondary-500 transition-colors">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-lg">Full Paper Submission</h4>
+                                    <span class="text-secondary-400 font-bold text-sm bg-secondary-900/50 px-2 py-1 rounded">May 30, 2026</span>
+                                </div>
+                                <p class="text-sm text-gray-300">Submit your complete research paper via our portal.</p>
+                            </div>
+                        </div>
+
+                        <!-- Date 2 -->
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-4 rounded-xl border border-white/20 hover:border-secondary-500 transition-colors">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-lg">Acceptance Notification</h4>
+                                    <span class="text-secondary-400 font-bold text-sm bg-secondary-900/50 px-2 py-1 rounded">July 15, 2026</span>
+                                </div>
+                                <p class="text-sm text-gray-300">Authors will be notified of the review outcome.</p>
+                            </div>
+                        </div>
+
+                        <!-- Date 3 -->
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                                <i class="fas fa-camera"></i>
+                            </div>
+                            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-4 rounded-xl border border-white/20 hover:border-secondary-500 transition-colors">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-lg">Camera Ready Submission</h4>
+                                    <span class="text-secondary-400 font-bold text-sm bg-secondary-900/50 px-2 py-1 rounded">Aug 15, 2026</span>
+                                </div>
+                                <p class="text-sm text-gray-300">Final version of accepted papers due.</p>
+                            </div>
+                        </div>
+
+                        <!-- Date 4 -->
+                        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+                            <div class="flex items-center justify-center w-10 h-10 rounded-full border border-secondary-500 bg-secondary-600 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 animate-pulse">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-card p-4 rounded-xl border-2 border-secondary-500 bg-white/10">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h4 class="font-bold text-lg text-secondary-400">Conference Dates</h4>
+                                    <span class="text-white font-bold text-sm bg-secondary-600 px-2 py-1 rounded">Oct 15-17, 2026</span>
+                                </div>
+                                <p class="text-sm text-gray-200">Main event in Bandar Lampung.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Registration & Payment -->
+    <section id="registration" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-secondary-600 font-semibold tracking-wider uppercase text-sm">Join Us</span>
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mt-2 mb-4">Registration & Payment</h2>
+                <p class="text-gray-600">Choose the right ticket for you. Early bird rates available until August 30, 2026.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Plan 1 -->
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 hover:shadow-xl transition-all relative flex flex-col">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Student / IEEE Member</h3>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-extrabold text-gray-900">$150</span>
+                        <span class="text-gray-500 text-sm line-through">$200</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Full Access to all sessions</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Conference Kit & Materials</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Lunch and Coffee Breaks</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Certificate of Attendance</span></li>
+                    </ul>
+                    <a href="#" class="w-full py-3 px-4 bg-primary-50 text-primary-700 font-bold rounded-lg hover:bg-primary-100 transition-colors text-center border border-primary-200">Register Now</a>
+                </div>
+
+                <!-- Plan 2 (Highlighted) -->
+                <div class="bg-gradient-to-b from-primary-900 to-primary-800 rounded-2xl border border-primary-700 p-8 shadow-2xl transform md:-translate-y-4 relative flex flex-col text-white">
+                    <div class="absolute top-0 right-0 bg-secondary-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-xl uppercase tracking-wider">
+                        Most Popular
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Author (Regular)</h3>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-extrabold">$250</span>
+                        <span class="text-primary-300 text-sm line-through">$300</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-start"><i class="fas fa-check text-secondary-400 mt-1 mr-3"></i> <span class="text-gray-300">Publication of 1 Paper</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-secondary-400 mt-1 mr-3"></i> <span class="text-gray-300">Full Access to all sessions</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-secondary-400 mt-1 mr-3"></i> <span class="text-gray-300">Gala Dinner Ticket</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-secondary-400 mt-1 mr-3"></i> <span class="text-gray-300">Conference Kit & Lunch</span></li>
+                    </ul>
+                    <a href="#" class="w-full py-3 px-4 bg-secondary-500 text-white font-bold rounded-lg hover:bg-secondary-600 transition-colors text-center shadow-lg">Register & Pay</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="bg-white rounded-2xl border border-gray-200 p-8 hover:shadow-xl transition-all relative flex flex-col">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Non-Author / Participant</h3>
+                    <div class="flex items-baseline gap-2 mb-6">
+                        <span class="text-4xl font-extrabold text-gray-900">$100</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Access to Keynotes & Sessions</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Lunch and Coffee Breaks</span></li>
+                        <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-3"></i> <span class="text-gray-600">Networking Opportunities</span></li>
+                        <li class="flex items-start"><i class="fas fa-times text-red-400 mt-1 mr-3"></i> <span class="text-gray-400">No Paper Publication</span></li>
+                    </ul>
+                    <a href="#" class="w-full py-3 px-4 bg-primary-50 text-primary-700 font-bold rounded-lg hover:bg-primary-100 transition-colors text-center border border-primary-200">Register Now</a>
+                </div>
+            </div>
+            
+            <!-- Payment Methods Info -->
+            <div class="mt-12 text-center">
+                <p class="text-gray-500 mb-4 text-sm">We accept the following payment methods:</p>
+                <div class="flex justify-center items-center gap-4 text-3xl text-gray-400">
+                    <i class="fab fa-cc-visa hover:text-primary-600 transition-colors cursor-pointer"></i>
+                    <i class="fab fa-cc-mastercard hover:text-orange-500 transition-colors cursor-pointer"></i>
+                    <i class="fab fa-cc-paypal hover:text-blue-500 transition-colors cursor-pointer"></i>
+                    <i class="fas fa-university hover:text-gray-700 transition-colors cursor-pointer" title="Bank Transfer"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Publication -->
+    <section class="py-16 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-heading font-bold text-gray-900 mb-4">Publication Indexing</h2>
+                    <p class="text-gray-600 mb-6">
+                        All accepted and presented papers will be submitted for inclusion in reputable databases. Past conferences have been successfully indexed by:
+                    </p>
+                    <div class="flex flex-wrap gap-6 items-center">
+                        <!-- Placeholder text for logos since we don't have actual image assets -->
+                        <div class="text-2xl font-bold text-gray-400">Scopus</div>
+                        <div class="text-2xl font-bold text-gray-400">IEEE Xplore</div>
+                        <div class="text-2xl font-bold text-gray-400">Web of Science</div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white p-8 rounded-xl shadow-md border border-gray-100">
+                    <h3 class="text-xl font-bold text-primary-700 mb-3"><i class="fas fa-exclamation-circle mr-2"></i> Paper Formatting</h3>
+                    <p class="text-gray-600 text-sm mb-4">
+                        Please ensure your paper strictly follows the standard IEEE conference template. Papers that do not adhere to the guidelines will be rejected without review.
+                    </p>
+                    <a href="#" class="text-secondary-600 font-semibold hover:text-secondary-700 flex items-center">
+                        Download Template <i class="fas fa-file-word ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Join The Conference -->
+    <section class="py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary-900"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-primary-900 via-primary-800 to-secondary-900 opacity-90"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center text-white">
+            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6">Have Any Questions?</h2>
+            <p class="text-lg md:text-xl text-primary-100 mb-10">
+                About the International Conference for Networking, Electrical Engineering, Computer Science, and Technology.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="px-8 py-4 bg-secondary-500 text-white rounded-lg hover:bg-secondary-600 font-bold transition-all shadow-lg text-lg">
+                    Contact Us
+                </a>
+                <a href="#registration" class="px-8 py-4 bg-white/10 text-white rounded-lg hover:bg-white/20 font-bold transition-all border border-white/20 text-lg">
+                    Register as Attendee
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Get In Touch & 9. Have Any Questions? -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                
+                <!-- Get In Touch Form -->
+                <div>
+                    <span class="text-secondary-600 font-semibold tracking-wider uppercase text-sm">Contact Us</span>
+                    <h2 class="text-3xl font-heading font-bold text-gray-900 mt-2 mb-6">Get In Touch</h2>
+                    
+                    <!-- Map Location Teknokrat -->
+                    <div class="w-full rounded-xl overflow-hidden shadow-md mb-8 border border-gray-200 bg-gray-50">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.226620181534!2d105.2578159!3d-5.382383999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40dadc7970b277%3A0x5b1fe57f83b6416c!2sTeknokrat%20Indonesia%20University!5e0!3m2!1sen!2sid!4v1778894468156!5m2!1sen!2sid" class="w-full h-[300px]" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                    <!-- <form class="space-y-4" onsubmit="event.preventDefault(); alert('Form submitted! (Simulation)');">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                            <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all bg-white">
+                                <option>Paper Submission</option>
+                                <option>Registration/Payment</option>
+                                <option>Sponsorship</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 px-4 bg-primary-600 text-white font-bold rounded-lg hover:bg-primary-700 transition-colors shadow-md">
+                            Send Message
+                        </button>
+                    </form> -->
+                </div>
+
+                <!-- FAQ & Contact Info -->
+                <div>
+                    <h2 class="text-3xl font-heading font-bold text-gray-900 mb-6">Have Any Questions?</h2>
+                    
+                    <!-- Accordion FAQ (Simplified for pure HTML/Tailwind) -->
+                    <div class="space-y-4 mb-10">
+                        <details class="group bg-gray-50 rounded-lg border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-4 text-gray-900 font-medium">
+                                <span>Is there an online participation option?</span>
+                                <span class="transition duration-300 group-open:-rotate-180">
+                                    <i class="fas fa-chevron-down text-primary-500"></i>
+                                </span>
+                            </summary>
+                            <div class="px-4 pb-4 text-gray-600 text-sm">
+                                Yes, IConNECT 2026 will be held as a hybrid conference. You can choose to present physically in Bandar Lampung or virtually via Zoom.
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-lg border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-4 text-gray-900 font-medium">
+                                <span>What is the maximum page limit for papers?</span>
+                                <span class="transition duration-300 group-open:-rotate-180">
+                                    <i class="fas fa-chevron-down text-primary-500"></i>
+                                </span>
+                            </summary>
+                            <div class="px-4 pb-4 text-gray-600 text-sm">
+                                Standard papers should be 4-6 pages. Extra pages (up to 2) will incur an additional fee per page.
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-lg border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                            <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-4 text-gray-900 font-medium">
+                                <span>Do you offer accommodation packages?</span>
+                                <span class="transition duration-300 group-open:-rotate-180">
+                                    <i class="fas fa-chevron-down text-primary-500"></i>
+                                </span>
+                            </summary>
+                            <div class="px-4 pb-4 text-gray-600 text-sm">
+                                We have partnered with several hotels near the venue to offer discounted rates. Details will be provided upon registration.
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Direct Contact Info -->
+                    <div class="bg-primary-50 p-6 rounded-xl border border-primary-100">
+                        <h3 class="font-bold text-gray-900 mb-4">Direct Contact</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-secondary-500 mt-1 w-6"></i>
+                                <span class="text-gray-600">secretariat@iconnect2026.org</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt text-secondary-500 mt-1 w-6"></i>
+                                <span class="text-gray-600">+62 812 3456 7890 (WhatsApp Available)</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-secondary-500 mt-1 w-6"></i>
+                                <span class="text-gray-600">Universitas XYZ, Jl. Raden Intan No. 1,<br>Bandar Lampung, Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Partnership Running Logo -->
+    <section class="py-10 bg-white border-t border-gray-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4 text-center">
+            <h3 class="text-sm font-semibold text-gray-400 uppercase tracking-wider">Supported By Our Partners</h3>
+        </div>
+        
+        <!-- Marquee Container -->
+        <div class="relative flex overflow-x-hidden bg-white">
+            <!-- First Set of Logos -->
+            <div class="py-4 animate-marquee whitespace-nowrap flex items-center gap-12 px-8 min-w-full justify-around flex-shrink-0">
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-university"></i> IEEE Indonesia</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-building"></i> TechCorp</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-globe"></i> GlobalNet</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-bolt"></i> PowerSys</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-laptop-code"></i> DevSpace</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-satellite-dish"></i> TelcoId</div>
+            </div>
+            
+            <!-- Second Set of Logos (Duplicate for seamless scroll) -->
+            <div class="py-4 animate-marquee whitespace-nowrap flex items-center gap-12 px-8 min-w-full justify-around flex-shrink-0" aria-hidden="true">
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-university"></i> IEEE Indonesia</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-building"></i> TechCorp</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-globe"></i> GlobalNet</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-bolt"></i> PowerSys</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-laptop-code"></i> DevSpace</div>
+                <div class="text-2xl font-bold text-gray-300 font-heading"><i class="fas fa-satellite-dish"></i> TelcoId</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-heading font-bold flex items-center gap-2 mb-4">
+                        <span class="text-blue-400">ICon</span><span class="text-secondary-500">NECT</span> <span class="text-white text-lg">2026</span>
+                    </a>
+                    <p class="text-gray-400 text-sm max-w-md mb-6">
+                        The international conference for networking, electrical engineering, computer science, and technology. Fostering innovation and global collaboration.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-blue-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-blue-600 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-pink-600 hover:text-white transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#call-for-papers" class="hover:text-secondary-400 transition-colors">Call for Papers</a></li>
+                        <li><a href="#dates" class="hover:text-secondary-400 transition-colors">Important Dates</a></li>
+                        <li><a href="#speakers" class="hover:text-secondary-400 transition-colors">Keynote Speakers</a></li>
+                        <li><a href="#registration" class="hover:text-secondary-400 transition-colors">Registration Fees</a></li>
+                        <li><a href="#" class="hover:text-secondary-400 transition-colors">Venue & Travel</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-b border-gray-700 pb-2 inline-block">Policies</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-secondary-400 transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-secondary-400 transition-colors">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-secondary-400 transition-colors">Cancellation Policy</a></li>
+                        <li><a href="#" class="hover:text-secondary-400 transition-colors">Code of Conduct</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">
+                    &copy; 2026 IConNECT Conference. All rights reserved.
+                </p>
+                <p class="text-gray-500 text-sm">
+                    Designed with <i class="fas fa-heart text-red-500 mx-1"></i> Universitas Teknokrat Indonesia
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 10) {
+                nav.classList.add('shadow-md');
+                nav.classList.replace('bg-white/90', 'bg-white/95');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.classList.replace('bg-white/95', 'bg-white/90');
+            }
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

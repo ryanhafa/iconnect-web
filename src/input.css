@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer utilities {.gradient-text {background: linear-gradient(to right, #1d4ed8, #ea580c);-webkit-background-clip: text;background-clip: text;color: transparent;}.hero-bg {
+    background-color: #0f172a;
+    background-image: 
+        radial-gradient(at 0% 0%, hsla(220, 100%, 20%, 0.5) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, hsla(25, 100%, 40%, 0.3) 0px, transparent 50%);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Hide scrollbar for marquee */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+}
